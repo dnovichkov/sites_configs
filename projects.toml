@@ -127,6 +127,18 @@ mode = "static"
 # ── Инструменты ──────────────────────────────────────────────────────────────
 
 [[project]]
+id = "beautiful-dates"
+title = "Красивые даты"
+description = "Узнайте, когда вам исполнится 7 777 дней или 555 недель, и добавьте эту дату в календарь."
+category = "tools"
+mark = "777"
+web = "beautiful-dates.dmdp.ru"
+
+[project.deploy]
+repo = "beautiful-dates"
+mode = "static"
+
+[[project]]
 id = "money-envelope"
 title = "Money Envelope"
 description = "Конверт для денежного подарка с вашей фотографией и поздравлением: PDF для печати на A4."

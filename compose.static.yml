@@ -6,3 +6,4 @@ services:
       - ../math_training:/srv/static/math_training:ro
       - ../english_training:/srv/static/english_training:ro
       - ../russkij-yazyk-2-klass-kanakina-trenazhery:/srv/static/russkij-yazyk-2-klass-kanakina-trenazhery:ro
+      - ../beautiful-dates:/srv/static/beautiful-dates:ro

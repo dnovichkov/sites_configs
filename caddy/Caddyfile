@@ -40,6 +40,10 @@ russkij-yazyk.dmdp.ru {
 
 # Инструменты
 
+beautiful-dates.dmdp.ru {
+	import static_site beautiful-dates
+}
+
 money-envelope.dmdp.ru {
 	import proxy money-envelope-frontend:80
 }
